@@ -15,11 +15,11 @@ React, Tailwind CSS, i18next, localStorage
 
 1. Clone the project:
    ```bash
-   git clone (https://github.com/jocodes06/Grade-Calculator-)
+    git clone https://github.com/jocodes06/Grade-Calculator-.git
    ```
 2. Go into the folder:
    ```bash
-   cd REPO-NAME
+   cd Grade-Calculator-
    ```
 3. Install dependencies:
    ```bash
