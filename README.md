@@ -15,7 +15,7 @@ React, Tailwind CSS, i18next, localStorage
 
 1. Clone the project:
    ```bash
-   git clone https://github.com/USERNAME/REPO-NAME.git
+   git clone (https://github.com/jocodes06/Grade-Calculator-)
    ```
 2. Go into the folder:
    ```bash
