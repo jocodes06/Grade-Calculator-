@@ -2,7 +2,7 @@
 
 A web app for managing grades and automatically calculating your average, weighted by credits. Available in Romanian and English.
 
-![Grade Calculator](assets/home.png)
+![Grade Calculator](src/assets/home.png)
 
 ## Tech Stack
 React, Tailwind CSS, i18next, localStorage
