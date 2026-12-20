@@ -1,0 +1,20 @@
+{
+  "title": "Calculator de Note",
+  "sub-info":"Media ponderată",
+  "sub-final-grade":"Nota finală",
+  "subject": "Materie",
+  "grade": "Notă(1-10)",
+   "credit": "Număr de credite(2-7)",
+  "addGrade": "Adaugă nota",
+  "grades": "Note",
+  "status":"Incomplet",
+  "success": "Promovat",
+  "failed":"Respins",
+  "input":"Engleză",
+  "average": "Media",
+  "percentage":"Pondere",
+  "subjects": "Materiile mele",
+  "deleteAll": "Șterge tot",
+  "noGrades": "Nu ai adăugat încă note.",
+  "progress": "Progres"
+}

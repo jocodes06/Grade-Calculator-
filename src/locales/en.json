@@ -1,0 +1,19 @@
+{
+  "title": "Grade Calculator",
+  "sub-info":"Weighted average",
+  "sub-final-grade":"Final grade",
+  "subject": "Subject",
+  "grade": "Grade(1-10)",
+  "credit": "Credits(2-7)",
+  "addGrade": "Add Grade",
+  "status":"Incomplete",
+  "success": "Passed",
+  "failed":"Failed",
+  "input":"English",
+  "grades": "Grades",
+  "average": "Average",
+  "percentage":"Weight",
+  "deleteAll": "Delete All",
+  "noGrades": "No grades added yet.",
+   "progress": "Progress"
+}
