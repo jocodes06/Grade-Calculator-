@@ -31,6 +31,11 @@ React, Tailwind CSS, i18next, localStorage
    ```
 5. Open the address shown in the terminal (usually `http://localhost:5173`).
 
+6. Run unit tests (Vitest):
+   ```bash
+   npm test
+   ```
+
 ## Usage
 1. Enter the subject name (3-50 characters).
 2. Enter the grade (1-10).
