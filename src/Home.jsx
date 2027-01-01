@@ -1,6 +1,8 @@
 import { useTranslation } from "react-i18next";
 import React from "react";
 
+import { calcPondere, calcNotaFinala, calcPondereFinala } from "./utils/calculator.js";
+
 export default function Home() {
   const{t,i18n} = useTranslation();
 
@@ -27,21 +29,15 @@ const handleSubmit = (e) => {
     materie: data.get("materie"),
     nota: Number(data.get("nota")),
     credite: Number(data.get("credit")),
-    pondere: (Number(data.get("nota")) / 10) * 100,
+    pondere: calcPondere(Number(data.get("nota"))),
   }]);
 
   e.target.reset();
 };
 
-const totalCredite = form.reduce((s, i) => s + i.credite, 0);
+const notaFinala = calcNotaFinala(form);
+const pondereFinala = calcPondereFinala(form);
 
-const notaFinala = form.length
-  ? form.reduce((s, i) => s + i.nota * i.credite, 0) / totalCredite
-  : null;
-
-const pondereFinala = form.length
-  ? form.reduce((s, i) => s + i.pondere * i.credite, 0) / totalCredite
-  : null;
 
   return (
     <>

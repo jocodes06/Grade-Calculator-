@@ -1,21 +1,7 @@
 import { describe, it, expect } from "vitest";
 
-const calcTotalCredite = (form) =>
-  form.reduce((s, i) => s + i.credite, 0);
+import { calcPondere, calcNotaFinala, calcPondereFinala } from "../utils/calculator.js";
 
-const calcNotaFinala = (form) => {
-  const totalCredite = calcTotalCredite(form);
-  return form.length
-    ? form.reduce((s, i) => s + i.nota * i.credite, 0) / totalCredite
-    : null;
-};
-
-const calcPondereFinala = (form) => {
-  const totalCredite = calcTotalCredite(form);
-  return form.length
-    ? form.reduce((s, i) => s + i.pondere * i.credite, 0) / totalCredite
-    : null;
-};
 
 describe("Grade Calculator - calculele din Home.jsx", () => {
   it("calculeaza corect nota finala și ponderea finala pentru 2 materii", () => {
